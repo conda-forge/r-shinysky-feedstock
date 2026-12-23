@@ -3,7 +3,7 @@
 
 package:
   name: r-shinysky
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
 
 build:
   noarch: generic
-  number: 1006
+  number: 1007
   rpaths:
     - lib/R/lib/
     - lib/
